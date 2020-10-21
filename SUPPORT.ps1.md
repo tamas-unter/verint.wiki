@@ -16,6 +16,7 @@
 ## Get-PathFromInum
 ## Get-ProcessNames
 ## Extract-RISProcesses
+## Parse-VersionReport
 ## Extract-LineRange
 ## Get-RISRedundancyStatus
 ## List-SessionsForContact
